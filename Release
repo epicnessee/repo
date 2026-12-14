@@ -1,0 +1,29 @@
+Origin: HomeGestures
+Label: HomeGestures
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm64
+Components: main
+Description: HomeGestures tweak repo
+Date: Mon, 14 Dec 2026 07:16:01 +0000
+MD5Sum:
+ 6ca070da16c93d5776e6feac4da0c37e              591 Packages
+ b3c9f70aa149afd772b53ae9ccc44d71              447 Packages.bz2
+ cc9a449a14db7e58dc34bdade12b81bb              410 Packages.gz
+ 0b550c18198d039330e32ac3ccd93b69              484 Packages.xz
+SHA1:
+ 1aefb0677095845bfebf44bfca6832f9491361b3              591 Packages
+ 6500df99e7b471a7ada84a7cb4a0327e4684b683              447 Packages.bz2
+ 0e880325e6dd57caa8c05707dcc17f2140ed8df7              410 Packages.gz
+ d5dd6c25ea237f97380e79ae2d37f32a1177505d              484 Packages.xz
+SHA256:
+ 535a6cd3e61634a720d3855415a07a5fe6015ef96b85f366887e686069e93a7f              591 Packages
+ d8916951cd6692f7dfd3e7252c85291618e720f20e0744976ba88b2faf95400e              447 Packages.bz2
+ fbdbbf84c2ba11e33f46d7425f3486ad61d26a1d947c436362fcef1353e740e0              410 Packages.gz
+ a6f5336d83f76f2928249129eb276a9c955fa93db5350c6d0973c766ab3580ff              484 Packages.xz
+SHA512:
+ 8c5aa0b6ebd704e3c3d1d2eb59040225a07b84f3615c74003219b6090b9e701cdfdf92f6d3decb3aac68cd2d1e5377f424129ac105284061af114d04b582a373              591 Packages
+ 025dc5ff14faa400d2ecba4a8144e1dbdf7ce63e41af80ff523795605d7675f631c2f24cf9f7d7d4e82d64c2e22abc63de06e39672d6b055eb79bf9244807548              447 Packages.bz2
+ 1e5aa5aa12ae5ced0d6f9c61661df5021a27ae91a092552ac97a9655cebd270e43a63d6cd8e0b8f62449521e39c775ea9ddb03d2ca98cdc78c3a8cd79afeb5f9              410 Packages.gz
+ d342a442742c071707641caf53cd33221fd1cead633031b4dcc390a736e026e0f6c76643b0fde7609ebc7c4dc1ef109161f31d8b23136e6fbead8491fb952a8f              484 Packages.xz
