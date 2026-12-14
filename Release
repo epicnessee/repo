@@ -1,29 +1,29 @@
-Origin: HomeGestures
-Label: HomeGestures
+Origin: epicness repo
+Label: epicness repo
 Suite: stable
 Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm64
 Components: main
-Description: HomeGestures tweak repo
-Date: Mon, 14 Dec 2026 07:17:15 +0000
+Description: epicness repo
+Date: Mon, 14 Dec 2026 12:14:28 +0000
 MD5Sum:
- 9f0ab828c7f264deccc5b08b3f6154a4              575 Packages
- 51c022858a8f93969f1606c3a1022afb              440 Packages.bz2
- 8c96816596a883052bd9a6762dd89e5b              405 Packages.gz
- 049e95e67b320dbae68ae5366402529d              476 Packages.xz
+ e7e026f73fbf46228e04ed46c7110b5b              575 Packages
+ 05711966f7add312984250318c787a18              437 Packages.bz2
+ b338835f1c4dd218a55157a1c4d7c817              406 Packages.gz
+ b6faf9ac5582b9d3f9defb57e753d1f3              476 Packages.xz
 SHA1:
- 5eba1b176a98f5fa14bb471260d2b0bc4c424d96              575 Packages
- 77efef1a4dc84b992d74e1702eb6703bbb2b14fd              440 Packages.bz2
- e153e4cf7a7d8bece9ab2825b4a1e364351dd94f              405 Packages.gz
- 2429a5d4d04358c62ab327b77ebf57d8ecf8d5d7              476 Packages.xz
+ c616b388cb96737a28467c82e91de85e5993279e              575 Packages
+ c8eb729d0c7b3f34a3ef03b285915e62e06317aa              437 Packages.bz2
+ 10928975f43b6d002a52033acd279d303a861f2d              406 Packages.gz
+ 0e6764954625190088de569bb4b8fc5a4b24b27d              476 Packages.xz
 SHA256:
- 6d7975861bd41b340caf8147cebb2b95fd077ea9b5cdc4272e68600ccc44d07a              575 Packages
- b8637dbfe766a0c22cadf0b953124697e480038864e88359b6014e0e1caf1382              440 Packages.bz2
- 0f80c4683f292deb4816ebf1e4f075ea9c0796e8d4de8f087b7924a99e28448d              405 Packages.gz
- d503de5b4d330682c8d2205c4ac97b85a4f0b83a830d7c6d66762f3037459b62              476 Packages.xz
+ fb694dca2d87f36111d4464d02a017a6ef732ca7ed782460434eedbef611b623              575 Packages
+ 34ff904a176f403f811172daca8bd0b009680ba668d9c883902b329ea7c986f4              437 Packages.bz2
+ 338250866a8a3a505cb42275b0e9d89f5f301609ac44d451b2895f83949ef841              406 Packages.gz
+ 082b76c7c5a3b965ed583512b63b190b2049f6525b476d3e1ce878a558df7efe              476 Packages.xz
 SHA512:
- 66ca4b612069605ca28116c9ac96ac2a15f310a43fab9af0bf0a34e6c0d435132b27f82558c516cc312cabe4ff8a92c07348aae0ad55a74ce94ee2983fee97ef              575 Packages
- c7d153a4bcc46b474864f12dfd32304d8e23e11aafb73f47309f2bf2bdc1e9ffa124209de6edf058f384ea1dcd940d1335ef497a62327edb2780c111c3626ff5              440 Packages.bz2
- 77fb4b5f19b33d263ec463cd2b5f6d4b7349c7054fc195433a1d41ad4da9948cf273f850ef53830ebab737961c7249bf57e0b202f0a626fec90b0ab0c855073c              405 Packages.gz
- 5f63a0df59a1ab02a98072e0326b6b590d57c93e2cf6916296a9ab855863e44cae98db9785b4d361077ab544159245d04d3f4dfa972441ce639ada0009681544              476 Packages.xz
+ 43e54fc3216b775315e61ab8ad0be05c9e11968619d4b6f1f9b009631d66019de97fd4cceb2b498726c050ba03110a0ad65437a8d33de8831f1425a0f35bb4ce              575 Packages
+ 9db569cbb94a7cf71d7d34bc18d664d974f73f161334579308206ed44a81eced36c3b9e663407555799c516e7aa6bbdc73041f5bf5d6b264a37386c11e4859ea              437 Packages.bz2
+ a360f524bd6b623513633aa702a5e871da697647a5d561f40d2a3998bde300dfc6ef9761e524d351b34b81350b271d75dd1d23f7d4d7f4da943c9dd94330096c              406 Packages.gz
+ e93d2558e1e7988989a527126ad0e36daf0248881e95ecb4303c948caba1e04d1a1e2b295418299909f5fbcd04e38eae832bd98126123f1100ceae2fb3221428              476 Packages.xz
