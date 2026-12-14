@@ -1,14 +1,14 @@
 Package: com.epicnessee.homegestures
-Version: 1.0.0-1+debug
+Version: 1.0.0
 Architecture: iphoneos-arm64
 Maintainer: epicnessee
 Installed-Size: 88
 Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 17.0)
-Filename: debs/com.epicnessee.homegestures_1.0.0-1+debug_iphoneos-arm64.deb
-Size: 2772
-MD5sum: 0037a6f5198fecc4ccbadc5992416aca
-SHA1: 8cc77d440ac48df23f8a938496bc252af32aad54
-SHA256: 5115e8fcfdc509d5dcf8ecece614a44f40884a9e57574c559891159d6848da97
+Filename: debs/com.epicnessee.homegestures_1.0.0_iphoneos-arm64.deb
+Size: 2300
+MD5sum: 700a8bd193e5b22344af1b429358cfb0
+SHA1: 5b7f9cbe2933b6acbcfcac048ec98300fae70505
+SHA256: c34271792b3e9dc0d79f78884930ac48e274ac6850c677f6bb65337925d39aaa
 Section: Tweaks
 Description: iPhone X-style swipe gestures and home bar for the iPhone 8 / 8 Plus on iOS 16
 Author: epicnessee
